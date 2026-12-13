@@ -5,5 +5,11 @@ def dot_product(x: list, y: list) -> float:
     Returns the dot product as a float.
     """
     # Write code here
-    return np.dot(x, y)
-    pass
+    # a = [1, 2], b = [3, 4]
+    # a.b = 1*3 + 2*4 = 11
+    size = len(x)
+    dot_prod = 0
+    for i in range(size):
+        prod = x[i] * y[i]
+        dot_prod = dot_prod + prod
+    return dot_prod
