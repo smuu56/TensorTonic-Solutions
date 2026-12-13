@@ -15,5 +15,5 @@ def vector_norms(v: list) -> np.ndarray:
         l2_norm = l2_norm + abs(v[i])**2
         if inf_norm < abs(v[i]):
             inf_norm = abs(v[i])
-    return [l1_norm, l2_norm**0.5, max(list(map(abs, v)))]
+    # return [l1_norm, l2_norm**0.5, max(list(map(abs, v)))]
     return [l1_norm, l2_norm**0.5, inf_norm]
