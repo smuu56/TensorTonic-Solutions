@@ -8,7 +8,7 @@ def vector_norms(v: list) -> np.ndarray:
     l2_norm = 0
     inf_norm = float('-inf')
     # l1 norm just add all absolute components of vector
-    # l2 norm is nothing by magnitute of vector sqrt(v1^2 + v2^2 + v3^2 + ..)
+    # l2 norm is nothing but magnitute of vector -> sqrt(v1^2 + v2^2 + v3^2 + ..)
     # infinity norm is just maximum absolute value in a vector max(abs(v))
     for i in range(len(v)):
         l1_norm = l1_norm + abs(v[i])  
