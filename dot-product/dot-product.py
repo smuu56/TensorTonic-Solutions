@@ -12,4 +12,5 @@ def dot_product(x: list, y: list) -> float:
     for i in range(size):
         prod = x[i] * y[i]
         dot_prod = dot_prod + prod
+    # return np.dot(x, y)
     return dot_prod
