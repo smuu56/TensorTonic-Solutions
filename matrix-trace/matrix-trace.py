@@ -6,11 +6,9 @@ def matrix_trace(A: list) -> float:
     """
     # Write code here
     A = np.array(A)
-    A_shape = A.shape
+    rows, cols  = A.shape
     trace = 0
-    for i in range(A_shape[0]):
-        for j in range(A_shape[1]):
-            if i==j:
-                trace = trace + A[i, j]
+    for i in range(rows):
+            trace = trace + A[i, i]
     return trace
     pass
